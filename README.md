@@ -41,6 +41,21 @@ uma vez por partida. Dá para jogar com duas pessoas no mesmo celular ou contra 
   <img src="img/gridncrown-tabuleiro.png" width="230" alt="Grid n Crown: exército posicionado no tabuleiro 5x5">
 </p>
 
+### 💸 AjudaPag (Flutter)
+
+Pega a chave Pix, o Pix copia e cola ou o código do boleto de uma foto, de um QR code
+ou de uma conversa colada, e entrega pronto para colar no app do banco. Links de
+pagamento são conferidos nas listas do Banco Central, e os sinais de golpe aparecem
+antes do botão de copiar.
+
+- **Flutter** (iOS e Android)
+
+<p align="center">
+  <img src="img/ajudapag-inicio.png" width="230" alt="AjudaPag no iPhone: tela inicial com Câmera, Colar conversa e QR Code">
+  &nbsp;&nbsp;
+  <img src="img/ajudapag-resultado.png" width="230" alt="AjudaPag no Android: chave Pix tirada de uma conversa colada, pronta para copiar">
+</p>
+
 ---
 
 ## Outros trabalhos
