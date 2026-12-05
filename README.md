@@ -88,10 +88,7 @@ lançado fica no celular e é enviado sozinho quando a conexão volta.
 ---
 
 ## Outros trabalhos
-
-- [Planilha Financeira](https://planilha-financeira.netlify.app/): versão web da Planilha de Investimentos do Investidor Sardinha (em andamento)
 - [Landing page da psicóloga Ana Mendonça](https://anamendoncapsi.netlify.app/)
 
 ## Contato
-
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/romulomotta/)
