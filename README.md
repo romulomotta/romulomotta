@@ -56,6 +56,35 @@ antes do botão de copiar.
   <img src="img/ajudapag-resultado.png" width="230" alt="AjudaPag no Android: chave Pix tirada de uma conversa colada, pronta para copiar">
 </p>
 
+### 🦆 Farm Attack (Flutter)
+
+Tower defense com gestão de fazenda: à noite, patos arqueiros e gansos defendem a
+fazenda das raposas que chegam pelo caminho; de dia, o jogador escolhe entre consertar,
+plantar e colher, ou comprar e posicionar novos bichos. Em pixel art, jogado deitado.
+Em desenvolvimento.
+
+- **Flutter + Flame** (iOS e Android)
+
+<p align="center">
+  <img src="img/farmattack-titulo.jpg" width="400" alt="Farm Attack: tela de título com a fazenda, os patos arqueiros e o ganso">
+  &nbsp;&nbsp;
+  <img src="img/farmattack-noite.png" width="400" alt="Farm Attack: primeira noite, com patos e gansos defendendo a fazenda de uma raposa">
+</p>
+
+### 🩺 My Clinic (Flutter)
+
+App de uma psicóloga para registrar os recebimentos do consultório e acompanhar
+a agenda, os vencimentos e o quanto recebeu no mês. Funciona sem internet: o que é
+lançado fica no celular e é enviado sozinho quando a conexão volta.
+
+- **Flutter** (Android), feito para conversar com uma API em **Kotlin + Ktor**
+
+<p align="center">
+  <img src="img/myclinic-inicio.png" width="230" alt="My Clinic: tela inicial com o resumo da semana, os próximos vencimentos e as consultas e recebimentos do dia (dados fictícios)">
+  &nbsp;&nbsp;
+  <img src="img/myclinic-financas.png" width="230" alt="My Clinic: aba Finanças com as últimas transações e os atalhos Novo recebimento e Envio Casa (dados fictícios)">
+</p>
+
 ---
 
 ## Outros trabalhos
