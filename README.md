@@ -58,9 +58,9 @@ antes do botão de copiar.
 
 ### 🦆 Farm Attack (Flutter)
 
-Tower defense com gestão de fazenda: à noite, patos arqueiros e gansos defendem a
-fazenda das raposas que chegam pelo caminho; de dia, o jogador escolhe entre consertar,
-plantar e colher, ou comprar e posicionar novos bichos. Em pixel art, jogado deitado.
+Tower defense com gestão de fazenda: à noite, patos arqueiros, gansos e castores seguram
+os predadores no caminho, enquanto cachorro, gato e galo protegem o terreiro; de dia, o
+jogador conserta, colhe, planta e compra bichos. Em pixel art, jogado deitado.
 Em desenvolvimento.
 
 - **Flutter + Flame** (iOS e Android)
@@ -68,7 +68,7 @@ Em desenvolvimento.
 <p align="center">
   <img src="img/farmattack-titulo.jpg" width="400" alt="Farm Attack: tela de título com a fazenda, os patos arqueiros e o ganso">
   &nbsp;&nbsp;
-  <img src="img/farmattack-noite.png" width="400" alt="Farm Attack: primeira noite, com patos e gansos defendendo a fazenda de uma raposa">
+  <img src="img/farmattack-noite.png" width="400" alt="Farm Attack: primeira noite, com patos e gansos contra as raposas e o cachorro, o gato e o galo no terreiro">
 </p>
 
 ### 🩺 My Clinic (Flutter)
