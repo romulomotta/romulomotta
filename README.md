@@ -73,11 +73,7 @@ Em desenvolvimento.
 
 ### ⚔️ Mythlords (Flutter)
 
-Batalha de cartas tática em um tabuleiro 3x3, com figuras da história e da mitologia em
-quatro exércitos: grego, nórdico, japonês e latino-americano. Cada carta ataca com um
-número em cada lado, as magias mudam o rumo da mesa e o general entra em campo ou se
-sacrifica por um poder. Contra o computador ou a dois no mesmo celular, sem internet.
-Em pixel art. Em desenvolvimento.
+Batalha de cartas tática em um tabuleiro 3x3, com figuras da história e da mitologia.
 
 - **Flutter** (iOS e Android)
 
