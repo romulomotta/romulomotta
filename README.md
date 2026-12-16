@@ -71,6 +71,22 @@ Em desenvolvimento.
   <img src="img/farmattack-noite.png" width="400" alt="Farm Attack: primeira noite, com patos e gansos contra as raposas e o cachorro, o gato e o galo no terreiro">
 </p>
 
+### ⚔️ Mythlords (Flutter)
+
+Batalha de cartas tática em um tabuleiro 3x3, com figuras da história e da mitologia em
+quatro exércitos: grego, nórdico, japonês e latino-americano. Cada carta ataca com um
+número em cada lado, as magias mudam o rumo da mesa e o general entra em campo ou se
+sacrifica por um poder. Contra o computador ou a dois no mesmo celular, sem internet.
+Em pixel art. Em desenvolvimento.
+
+- **Flutter** (iOS e Android)
+
+<p align="center">
+  <img src="img/mythlords-inicio.png" width="230" alt="Mythlords: tela inicial com dois generais frente a frente no tabuleiro">
+  &nbsp;&nbsp;
+  <img src="img/mythlords-partida.png" width="230" alt="Mythlords: partida entre o exército grego e o japonês, com a mão de cartas aberta">
+</p>
+
 ### 🩺 My Clinic (Flutter)
 
 App de uma psicóloga para registrar os recebimentos do consultório e acompanhar
